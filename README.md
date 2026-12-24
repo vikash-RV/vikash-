@@ -20,5 +20,5 @@ A beginner-friendly repository for practicing the fundamentals of web developmen
 **Vikash Kumar Rajbhar**  
 B.Tech CSE Student | Frontend Web Developer
 
-- GitHub: [vikash-RV](https://github.com/vikash-RV)
+- GitHub: [vikash-rajbhar](https://github.com/vikash-rajbhar)
 - LinkedIn: [Vikash Kumar Rajbhar](https://www.linkedin.com/in/vikash-kumar-rajbhar-373426257)
